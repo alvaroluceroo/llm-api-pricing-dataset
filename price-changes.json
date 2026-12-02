@@ -2,11 +2,11 @@
   "name": "AI Signal LLM API pricing dataset: recorded price changes",
   "publisher": "AI Signal",
   "homepage": "https://aisignalhq.com/data/",
-  "generatedAt": "2026-12-01T05:31:17.639Z",
+  "generatedAt": "2026-12-02T12:12:37.448Z",
   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "LLM API pricing data by AI Signal (https://aisignalhq.com/api-pricing/), licensed under CC BY 4.0.",
-  "rowCount": 38,
+  "rowCount": 39,
   "rows": [
     {
       "id": "google-flash-promo-ends",
@@ -112,6 +112,33 @@
       "summary": "Gemini 4 Carbon pricing is introductory until November 30, 2026. On December 1, 2026 it doubles: input from $2.00 to $4.00 and output from $10.00 to $20.00 per million tokens, the list prices Google shows next to the introductory ones.",
       "sourceUrl": "https://aistudio.google.com/docs/pricing",
       "pageUrl": "https://aisignalhq.com/price-changes/#google-gemini-4-carbon-promo-ends"
+    },
+    {
+      "id": "openai-gpt-5-6-sol-promo-ends",
+      "effectiveDate": "2026-12-01",
+      "provider": "openai",
+      "kind": "provider",
+      "direction": "increase",
+      "multiplier": 1.25,
+      "affects": [
+        "openai/gpt-5.6-sol"
+      ],
+      "figures": [
+        {
+          "model": "openai/gpt-5.6-sol",
+          "before": {
+            "input": 4,
+            "output": 20
+          },
+          "after": {
+            "input": 5,
+            "output": 30
+          }
+        }
+      ],
+      "summary": "End of a promotion, a price change by OpenAI. Until November 30, 2026 OpenAI's pricing page and GPT-5.6 Sol's model page said 'GPT-5.6 Sol’s promotional pricing is available until November 30, 2026.' and priced it at $4.00 input and $20.00 output per million tokens ($0.40 cached input), with no price for after the promotion. From December 1, 2026 the pricing page prints '| gpt-5.6-sol | $5.00 | $30.00 | $0.50 | $6.25 | $12.50 | $10.00 | $45.00 | $1.00 | $12.50 | $25.00 |': input from $4.00 to $5.00 and output from $20.00 to $30.00 per million tokens, cached input from $0.40 to $0.50, and for prompts over 272K tokens $10.00 input and $45.00 output (it was $8.00 and $30.00); the sentence about the promotion is gone. First seen by AI Signal at 16:00 UTC on December 1, 2026 (at about 05:30 UTC the pages still showed the promotion); the quotes are from the reading of December 2, 2026. OpenAI does not say when it changed the page.",
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+      "pageUrl": "https://aisignalhq.com/price-changes/#openai-gpt-5-6-sol-promo-ends"
     },
     {
       "id": "mistral-cached-input-no-longer-published",
