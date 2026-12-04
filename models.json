@@ -2,11 +2,11 @@
   "name": "AI Signal LLM API pricing dataset: current models",
   "publisher": "AI Signal",
   "homepage": "https://aisignalhq.com/data/",
-  "generatedAt": "2026-12-04T09:01:20.591Z",
+  "generatedAt": "2026-12-04T11:36:55.601Z",
   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "LLM API pricing data by AI Signal (https://aisignalhq.com/api-pricing/), licensed under CC BY 4.0.",
-  "rowCount": 86,
+  "rowCount": 85,
   "rows": [
     {
       "id": "alibaba/qwen3.7-flash",
@@ -893,28 +893,6 @@
       "verifiedAt": "2026-11-30",
       "sourceUrl": "https://aistudio.google.com/docs/pricing",
       "pageUrl": "https://aisignalhq.com/models/google-gemini-3.8-flash/"
-    },
-    {
-      "id": "google/gemini-4-argon",
-      "apiId": "gemini-4-argon",
-      "maker": "google",
-      "makerName": "Google",
-      "name": "Gemini 4 Argon",
-      "status": "current",
-      "priceStatus": "priced",
-      "inputPerMTok": 4,
-      "outputPerMTok": 20,
-      "cachedInputPerMTok": 0.2,
-      "cacheWritePerMTok": null,
-      "cacheWrite1hPerMTok": null,
-      "priceRegion": null,
-      "longPromptTiers": [],
-      "contextWindow": 1048576,
-      "maxOutput": 65536,
-      "promotion": null,
-      "verifiedAt": "2026-12-01",
-      "sourceUrl": "https://aistudio.google.com/docs/pricing",
-      "pageUrl": "https://aisignalhq.com/models/google-gemini-4-argon/"
     },
     {
       "id": "google/gemini-4-carbon",
