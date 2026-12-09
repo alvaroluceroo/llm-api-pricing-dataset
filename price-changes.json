@@ -2,11 +2,11 @@
   "name": "AI Signal LLM API pricing dataset: recorded price changes",
   "publisher": "AI Signal",
   "homepage": "https://aisignalhq.com/data/",
-  "generatedAt": "2026-12-04T11:36:55.605Z",
+  "generatedAt": "2026-12-09T15:36:34.897Z",
   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "LLM API pricing data by AI Signal (https://aisignalhq.com/api-pricing/), licensed under CC BY 4.0.",
-  "rowCount": 39,
+  "rowCount": 41,
   "rows": [
     {
       "id": "google-flash-promo-ends",
@@ -58,6 +58,60 @@
       "summary": "Gemini 3.6, 3.7 and 3.8 Flash pricing is promotional until December 31, 2026. On January 1, 2027 it doubles: input from $0.75 to $1.50 and output from $3.75 to $7.50 per million tokens, the list prices Google shows next to the promotional ones.",
       "sourceUrl": "https://aistudio.google.com/docs/pricing",
       "pageUrl": "https://aisignalhq.com/price-changes/#google-flash-promo-ends"
+    },
+    {
+      "id": "groq-gpt-oss-120b-price-up",
+      "effectiveDate": "2026-12-07",
+      "provider": "groq",
+      "kind": "provider",
+      "direction": "increase",
+      "multiplier": 2.2,
+      "affects": [
+        "openai/gpt-oss-120b"
+      ],
+      "figures": [
+        {
+          "model": "openai/gpt-oss-120b",
+          "before": {
+            "input": 0.15,
+            "output": 0.6
+          },
+          "after": {
+            "input": 0.33,
+            "output": 0.71
+          }
+        }
+      ],
+      "summary": "Groq raised the price of gpt-oss-120b from $0.15 to $0.33 input and from $0.60 to $0.71 output per million tokens; its model page prices cached input at $0.17, up from $0.075. Groq's models page read by AI Signal on November 30, 2026 printed 'GPT OSS 120B openai/gpt-oss-120b | 500 | $0.15 input $0.60 output'; read on December 7, 2026 it printed 'GPT OSS 120B openai/gpt-oss-120b | 500 | $0.33 input $0.71 output', in the same column ('PRICE PER 1M TOKENS'), and it still did on December 9, 2026. Groq's changelog does not mention it; the exact day of the change is not known, so the date here is the day it was seen.",
+      "sourceUrl": "https://console.groq.com/docs/models",
+      "pageUrl": "https://aisignalhq.com/price-changes/#groq-gpt-oss-120b-price-up"
+    },
+    {
+      "id": "groq-gpt-oss-20b-price-up",
+      "effectiveDate": "2026-12-07",
+      "provider": "groq",
+      "kind": "provider",
+      "direction": "increase",
+      "multiplier": 2.2667,
+      "affects": [
+        "openai/gpt-oss-20b"
+      ],
+      "figures": [
+        {
+          "model": "openai/gpt-oss-20b",
+          "before": {
+            "input": 0.075,
+            "output": 0.3
+          },
+          "after": {
+            "input": 0.17,
+            "output": 0.36
+          }
+        }
+      ],
+      "summary": "Groq raised the price of gpt-oss-20b from $0.075 to $0.17 input and from $0.30 to $0.36 output per million tokens; its model page prices cached input at $0.09, up from $0.037. Groq's models page read by AI Signal on November 30, 2026 printed 'GPT OSS 20B openai/gpt-oss-20b | 1000 | $0.075 input $0.30 output'; read on December 7, 2026 it printed 'GPT OSS 20B openai/gpt-oss-20b | 1000 | $0.17 input $0.36 output', in the same column ('PRICE PER 1M TOKENS'), and it still did on December 9, 2026. Groq's changelog does not mention it; the exact day of the change is not known, so the date here is the day it was seen.",
+      "sourceUrl": "https://console.groq.com/docs/models",
+      "pageUrl": "https://aisignalhq.com/price-changes/#groq-gpt-oss-20b-price-up"
     },
     {
       "id": "google-gemini-4-argon-promo-ends",
